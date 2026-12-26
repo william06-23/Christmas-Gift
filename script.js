@@ -10,7 +10,6 @@ const howtoButton = document.getElementById("howto-button");
 const howtoPanel = document.getElementById("howto-panel");
 const howtoClose = document.getElementById("howto-close");
 const tryAgainButton = document.getElementById("try-again-button");
-const endSceneButton = document.getElementById("end-scene-button");
 const homeScene = document.getElementById("home-scene");
 const cops = document.getElementById("cops");
 const santaHead = document.getElementById("santa-head");
@@ -36,7 +35,6 @@ const translations = {
     startCopy: "Help Santa Claus Get Home Before Mrs Claus Yells At Him And Beats Him With A Stick",
     start: "Start",
     howto: "How to play",
-    endScene: "View end scene",
     language: "Language",
     howtoMove: "Move up and down with arrow keys or W and S",
     howtoGift: "Press space to throw a gift",
@@ -65,7 +63,6 @@ const translations = {
     startCopy: "帮助圣诞老人在圣诞奶奶对他大喊并用棍子打他之前回到家",
     start: "开始",
     howto: "怎么玩",
-    endScene: "查看结局",
     language: "语言",
     howtoMove: "用方向键或 W 和 S 上下移动",
     howtoGift: "按空格键扔礼物",
@@ -94,7 +91,6 @@ const translations = {
     startCopy: "幫聖誕老人喺聖誕奶奶鬧佢同用條棍打佢之前返到屋企",
     start: "開始",
     howto: "點樣玩",
-    endScene: "睇結局",
     language: "語言",
     howtoMove: "用方向掣或者 W 同 S 上下移動",
     howtoGift: "撳空白鍵掟禮物",
@@ -1129,7 +1125,6 @@ languageSelect.addEventListener("change", () => {
 startButton.addEventListener("click", beginRound);
 tryAgainButton.addEventListener("click", beginRound);
 playAgainButton.addEventListener("click", beginRound);
-endSceneButton.addEventListener("click", arriveHome);
 howtoButton.addEventListener("click", () => {
   howtoPanel.hidden = false;
   howtoPanel.setAttribute("aria-hidden", "false");

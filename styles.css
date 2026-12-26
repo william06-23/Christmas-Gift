@@ -203,8 +203,7 @@ html[lang="zh-HK"] .win-card {
 }
 
 #howto-button,
-#howto-close,
-#end-scene-button {
+#howto-close {
   background: transparent;
   color: var(--cream);
   border: 2px solid rgba(255, 246, 232, 0.8);
@@ -214,9 +213,7 @@ html[lang="zh-HK"] .win-card {
 #howto-button:hover,
 #howto-button:focus-visible,
 #howto-close:hover,
-#howto-close:focus-visible,
-#end-scene-button:hover,
-#end-scene-button:focus-visible {
+#howto-close:focus-visible {
   background: rgba(255, 246, 232, 0.12);
 }
 
