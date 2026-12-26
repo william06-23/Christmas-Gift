@@ -1144,17 +1144,21 @@ window.addEventListener("resize", () => {
 });
 
 window.addEventListener("keydown", (event) => {
+  const crashLocked = crashing || document.body.classList.contains("crash") || document.body.classList.contains("flip");
   if (event.key === "ArrowUp" || event.key === "w" || event.key === "W") {
     event.preventDefault();
+    if (crashLocked) return;
     setLane(lane - 1);
   }
   if (event.key === "ArrowDown" || event.key === "s" || event.key === "S") {
     event.preventDefault();
+    if (crashLocked) return;
     setLane(lane + 1);
   }
   if (event.key === " " || event.code === "Space") {
     event.preventDefault();
-    if (!playing && !lost && !finishing) {
+    if (crashLocked || lost || finishing) return;
+    if (!playing) {
       if (!howtoPanel.hidden) return;
       beginRound();
       return;
